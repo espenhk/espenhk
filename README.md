@@ -1,82 +1,64 @@
+<!--
+  Styled with the Starfleet design system (Claude Design; tokens in espenhk-portfolio/src/design-system/starfleet/tokens.json).
+  GitHub strips CSS and fonts, so colours live in the image URLs:
+    accent #ff9f1c · secondary #cc99ff · tertiary #99ccff · highlight #e8655a · warm #ffcc99
+    ground #060a18 / #0c1030 · surface #131a2e · border #1e2640 · text #f0eddf / #9a9aaf
+  Images are dark panels in both GitHub themes, like the portfolio's stat panel.
+-->
+
 <div align="center">
 
-<a href="https://espenhk.lovable.app">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=10142C&height=230&section=header&text=ESPEN%20H.%20KRISTENSEN&fontSize=36&fontColor=E49D1B&fontAlignY=40&desc=Turning%20caffeine%20into%20pipelines%20since%202015.&descSize=16&descAlignY=58&descColor=10142C" width="100%" alt="Espen H. Kristensen"/>
+<a href="https://espen.hk">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:060a18,50:0c1030,100:060a18&height=220&section=header&text=ESPEN%20H.%20KRISTENSEN&fontSize=40&fontColor=ff9f1c&fontAlignY=38&desc=Turning%20caffeine%20into%20pipelines%20since%202015.&descSize=16&descAlignY=58&descColor=99ccff&animation=fadeIn" width="100%" alt="Espen H. Kristensen: Turning caffeine into pipelines since 2015."/>
 </a>
 
-
-Passionate about data engineering, LLMs and responsible AI.<br/>
+Passionate about **data engineering**, **LLMs** and **responsible AI**.<br/>
 Mathematical background, sports geek, cocktail nerd.
 
-<a href="https://espenhk.lovable.app">
-  <img src="https://img.shields.io/badge/espenhk.lovable.app-PORTFOLIO-F5A623?style=for-the-badge&labelColor=0D0F2E&logo=vercel&logoColor=F5A623" height="70" alt="Portfolio — espenhk.lovable.app"/>
-</a>
+<a href="https://espen.hk"><img src="https://img.shields.io/badge/Portfolio-espen.hk-ff9f1c?style=for-the-badge&labelColor=0a0e1a" height="36" alt="Portfolio: espen.hk"/></a>
+
+[![PwC Norway · Manager](https://img.shields.io/badge/PwC_Norway-Manager-cc99ff?style=flat-square&labelColor=131a2e)](https://linkedin.com/in/espenhk)
+[![Oslo, Norway](https://img.shields.io/badge/Based_in-Oslo_🇳🇴-99ccff?style=flat-square&labelColor=131a2e)](#)
+[![Email](https://img.shields.io/badge/Email-espenhkristensen%40gmail.com-e8655a?style=flat-square&labelColor=131a2e)](mailto:espenhkristensen@gmail.com)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-131a2e?style=flat-square&logo=linkedin&logoColor=ff9f1c)](https://linkedin.com/in/espenhk)
+[![Medium](https://img.shields.io/badge/Medium-131a2e?style=flat-square&logo=medium&logoColor=ff9f1c)](https://medium.com/@espenhk)
+[![Bluesky](https://img.shields.io/badge/Bluesky-131a2e?style=flat-square&logo=bluesky&logoColor=ff9f1c)](https://bsky.app/profile/bgosl.bsky.social)
+[![Instagram](https://img.shields.io/badge/Instagram-131a2e?style=flat-square&logo=instagram&logoColor=ff9f1c)](https://instagram.com/bgosl)
+[![YouTube](https://img.shields.io/badge/YouTube-131a2e?style=flat-square&logo=youtube&logoColor=ff9f1c)](https://www.youtube.com/c/espenhk)
 
 <br/>
 
-[![PwC Norway](https://img.shields.io/badge/PwC_Norway-Manager-D04A02?style=flat-square&logoColor=white)](https://linkedin.com/in/espenhk)
-&nbsp;
-![Oslo](https://img.shields.io/badge/Oslo_🇳🇴-1a1a2e?style=flat-square)
-&nbsp;
-[![Email](https://img.shields.io/badge/espenhkristensen%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:espenhkristensen@gmail.com)
+<img src="https://img.shields.io/badge/01-Repositories-0a0e1a?style=for-the-badge&labelColor=ff9f1c" alt="01 · Repositories"/>
 
-
-<a href="https://linkedin.com/in/espenhk" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="25" width="30"/></a>
-<a href="https://medium.com/@espenhk" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" height="25" width="30"/></a>
-<a href="https://bsky.app/profile/bgosl.bsky.social" target="blank"><img src="https://cdn.simpleicons.org/bluesky/0285FF" height="25" width="25"/></a>
-<a href="https://instagram.com/bgosl" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" height="25" width="30"/></a>
-<a href="https://www.youtube.com/c/espenhk" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" height="25" width="30"/></a>
+| Repository | Mission |
+|:--|:--|
+| [**gamer-ai**](https://github.com/espenhk/gamer-ai) | RL agent for TrackMania |
+| [**travelling-salesman-genetic**](https://github.com/espenhk/travelling-salesman-genetic) | Genetic algorithm + TSP solver |
+| [**twitch-clip-extension**](https://github.com/espenhk/twitch-clip-extension) | Random clip player for Twitch |
+| [**tromsoflaggfotball**](https://github.com/espenhk/tromsoflaggfotball) | Tromsø Flaggfotball front page |
 
 <br/>
 
-<p align="center">
-  <a href="https://github.com/espenhk/gamer-ai"><img src="https://img.shields.io/badge/gamer--ai-RL%20Agent%20for%20TrackMania-F5A623?style=flat-square&labelColor=0D0F2E&logo=github&logoColor=white" alt="gamer-ai"/></a>
-  <a href="https://github.com/espenhk/travelling-salesman-genetic"><img src="https://img.shields.io/badge/travelling--salesman--genetic-Genetic%20Algorithm%20%2B%20TSP%20Solver-F5A623?style=flat-square&labelColor=0D0F2E&logo=github&logoColor=white" alt="travelling-salesman-genetic"/></a>
-  <a href="https://github.com/espenhk/twitch-clip-extension"><img src="https://img.shields.io/badge/twitch--clip--extension-Random%20Clip%20Player-F5A623?style=flat-square&labelColor=0D0F2E&logo=github&logoColor=white" alt="twitch-clip-extension"/></a>
-  <a href="https://github.com/espenhk/tromsoflaggfotball"><img src="https://img.shields.io/badge/tromsoflaggfotball-Troms%C3%B8%20Flaggfotball%20Frontpage-F5A623?style=flat-square&labelColor=0D0F2E&logo=github&logoColor=white" alt="tromsoflaggfotball"/></a>
-</p>
+<img src="https://img.shields.io/badge/02-Personnel_Dossier-0a0e1a?style=for-the-badge&labelColor=ff9f1c" alt="02 · Personnel Dossier"/>
 
+| Department | Equipment |
+|:--|:--|
+| <img src="https://img.shields.io/badge/Cloud_%26_Infra-99ccff?style=flat-square" alt="Cloud & Infrastructure"/> | <a href="https://aws.amazon.com"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" title="AWS" width="36" height="36"/></a> <a href="https://azure.microsoft.com/"><img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" title="Azure" width="36" height="36"/></a> <a href="https://www.docker.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" title="Docker" width="36" height="36"/></a> <a href="https://kubernetes.io"><img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" title="Kubernetes" width="36" height="36"/></a> <a href="https://www.terraform.io/"><img src="https://www.vectorlogo.zone/logos/terraformio/terraformio-icon.svg" alt="Terraform" title="Terraform" width="36" height="36"/></a> <a href="https://www.linux.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="36" height="36"/></a> <a href="https://www.gnu.org/software/bash/"><img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="Bash" title="Bash" width="36" height="36"/></a> <a href="https://git-scm.com/"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" title="Git" width="36" height="36"/></a> |
+| <img src="https://img.shields.io/badge/Data_Platforms_%26_AI-cc99ff?style=flat-square" alt="Data Platforms & AI"/> | <a href="https://www.databricks.com/"><img src="https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/databricks.svg" alt="Databricks" title="Databricks" width="36" height="36"/></a> <a href="https://powerbi.microsoft.com/"><img src="https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/powerbi.svg" alt="Power BI" title="Power BI" width="36" height="36"/></a> <a href="https://azure.microsoft.com/en-us/products/ai-foundry"><img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure AI Foundry" title="Azure AI Foundry" width="36" height="36"/></a> <a href="https://azure.microsoft.com/en-us/products/devops"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azuredevops/azuredevops-original.svg" alt="Azure DevOps" title="Azure DevOps" width="36" height="36"/></a> |
+| <img src="https://img.shields.io/badge/Data_%26_Streaming-ff9f1c?style=flat-square" alt="Data & Streaming"/> | <a href="https://kafka.apache.org/"><img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="Kafka" title="Kafka" width="36" height="36"/></a> <a href="https://www.confluent.io/"><img src="https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/confluent.svg" alt="Confluent" title="Confluent" width="36" height="36"/></a> <a href="https://www.elastic.co"><img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" alt="Elasticsearch" title="Elasticsearch" width="36" height="36"/></a> <a href="https://www.elastic.co/kibana"><img src="https://www.vectorlogo.zone/logos/elasticco_kibana/elasticco_kibana-icon.svg" alt="Kibana" title="Kibana" width="36" height="36"/></a> <a href="https://grafana.com"><img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="Grafana" title="Grafana" width="36" height="36"/></a> <a href="https://www.mongodb.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="MongoDB" title="MongoDB" width="36" height="36"/></a> <a href="https://www.microsoft.com/en-us/sql-server"><img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="MS SQL Server" title="MS SQL Server" width="36" height="36"/></a> <a href="https://www.mysql.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" title="MySQL" width="36" height="36"/></a> <a href="https://www.postgresql.org"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="PostgreSQL" title="PostgreSQL" width="36" height="36"/></a> |
+| <img src="https://img.shields.io/badge/ML_%26_Data_Science-e8655a?style=flat-square" alt="ML & Data Science"/> | <a href="https://www.python.org"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" width="36" height="36"/></a> <a href="https://pandas.pydata.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" title="pandas" width="36" height="36"/></a> <a href="https://pytorch.org/"><img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="PyTorch" title="PyTorch" width="36" height="36"/></a> <a href="https://www.tensorflow.org"><img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="TensorFlow" title="TensorFlow" width="36" height="36"/></a> <a href="https://scikit-learn.org/"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit-learn" title="scikit-learn" width="36" height="36"/></a> <a href="https://seaborn.pydata.org/"><img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" title="seaborn" width="36" height="36"/></a> <a href="https://opencv.org/"><img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="OpenCV" title="OpenCV" width="36" height="36"/></a> <a href="https://www.mathworks.com/"><img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="MATLAB" title="MATLAB" width="36" height="36"/></a> |
+| <img src="https://img.shields.io/badge/Languages_%26_Web-ffcc99?style=flat-square" alt="Languages & Web"/> | <a href="https://www.typescriptlang.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="36" height="36"/></a> <a href="https://nextjs.org/"><img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" title="Next.js" width="36" height="36"/></a> <a href="https://nodejs.org"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="Node.js" title="Node.js" width="36" height="36"/></a> <a href="https://flask.palletsprojects.com/"><img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="Flask" title="Flask" width="36" height="36"/></a> <a href="https://www.java.com"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" title="Java" width="36" height="36"/></a> <a href="https://www.cprogramming.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" title="C" width="36" height="36"/></a> |
+| <img src="https://img.shields.io/badge/Tools_%26_Design-9a9aaf?style=flat-square" alt="Tools & Design"/> | <a href="https://postman.com"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" title="Postman" width="36" height="36"/></a> <a href="https://www.figma.com/"><img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" title="Figma" width="36" height="36"/></a> <a href="https://www.photoshop.com/en"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="Photoshop" title="Photoshop" width="36" height="36"/></a> |
 
+<br/>
 
-<h3 align="center">Cloud & Infrastructure</h3>
+<img src="https://img.shields.io/badge/03-Activity_Log-0a0e1a?style=for-the-badge&labelColor=ff9f1c" alt="03 · Activity Log"/>
 
-<p align="center">
-<a href="https://aws.amazon.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/></a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/></a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/></a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/></a> <a href="https://www.terraform.io/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/terraformio/terraformio-icon.svg" alt="terraform" width="40" height="40"/></a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/></a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/></a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/></a>
-</p>
+<br/><br/>
 
-<h3 align="center">Data Platforms & AI</h3>
+<img src="https://streak-stats.demolab.com/?user=espenhk&background=0a0e1a&border=1e2640&stroke=1e2640&ring=ff9f1c&fire=e8655a&currStreakNum=f0eddf&sideNums=f0eddf&currStreakLabel=ff9f1c&sideLabels=99ccff&dates=9a9aaf" height="150" alt="espenhk's GitHub contribution streak"/>
 
-<p align="center">
-<a href="https://www.databricks.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/databricks.svg" alt="databricks" width="40" height="40"/></a> <a href="https://powerbi.microsoft.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/powerbi.svg" alt="powerbi" width="40" height="40"/></a> <a href="https://azure.microsoft.com/en-us/products/ai-foundry" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure ai foundry" width="40" height="40"/></a> <a href="https://azure.microsoft.com/en-us/products/devops" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azuredevops/azuredevops-original.svg" alt="azure devops" width="40" height="40"/></a>
-</p>
-
-<h3 align="center">Data & Streaming</h3>
-
-<p align="center">
-<a href="https://kafka.apache.org/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="kafka" width="40" height="40"/></a> <a href="https://www.confluent.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/confluent.svg" alt="confluent" width="40" height="40"/></a> <a href="https://www.elastic.co" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" alt="elasticsearch" width="40" height="40"/></a> <a href="https://www.elastic.co/kibana" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/elasticco_kibana/elasticco_kibana-icon.svg" alt="kibana" width="40" height="40"/></a> <a href="https://grafana.com" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/></a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/></a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"><img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/></a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/></a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/></a>
-</p>
-
-<h3 align="center">ML & Data Science</h3>
-
-<p align="center">
-<a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/></a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/></a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/></a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/></a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"><img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/></a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/></a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/></a>
-</p>
-
-<h3 align="center">Languages & Web</h3>
-
-<p align="center">
-<a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/></a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"><img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/></a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/></a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/></a> <a href="https://www.java.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/></a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/></a>
-</p>
-
-<h3 align="center">Tools & Design</h3>
-
-<p align="center">
-<a href="https://postman.com" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/></a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/></a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/></a>
-</p>
-
-
-<img src="https://streak-stats.demolab.com/?user=espenhk&theme=dark&background=0D0F2E&border=F5A623&ring=F5A623&fire=F5A623&currStreakLabel=F5A623&sideLabels=CCCCCC&dates=CCCCCC&hide_border=false" height="140" alt="espenhk streak"/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0D0F2E&height=80&section=footer" width="100%" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:060a18,50:0c1030,100:060a18&height=90&section=footer" width="100%" alt=""/>
 
 </div>
