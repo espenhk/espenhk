@@ -12,6 +12,8 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:060a18,50:0c1030,100:060a18&height=220&section=header&text=ESPEN%20H.%20KRISTENSEN&fontSize=40&fontColor=ff9f1c&fontAlignY=38&desc=Turning%20caffeine%20into%20pipelines%20since%202015.&descSize=16&descAlignY=58&descColor=99ccff&animation=fadeIn" width="100%" alt="Espen H. Kristensen: Turning caffeine into pipelines since 2015."/>
 </a>
 
+<img src="https://streak-stats.demolab.com/?user=espenhk&background=0a0e1a&border=1e2640&stroke=1e2640&ring=ff9f1c&fire=e8655a&currStreakNum=f0eddf&sideNums=f0eddf&currStreakLabel=ff9f1c&sideLabels=99ccff&dates=9a9aaf" height="150" alt="espenhk's GitHub contribution streak"/>
+
 Passionate about **data engineering**, **LLMs** and **responsible AI**.<br/>
 Mathematical background, sports geek, cocktail nerd.
 
@@ -81,12 +83,6 @@ Mathematical background, sports geek, cocktail nerd.
 </p>
 
 <br/>
-
-<img src="https://img.shields.io/badge/04-Activity_Log-0a0e1a?style=for-the-badge&labelColor=ff9f1c" alt="04 · Activity Log"/>
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com/?user=espenhk&background=0a0e1a&border=1e2640&stroke=1e2640&ring=ff9f1c&fire=e8655a&currStreakNum=f0eddf&sideNums=f0eddf&currStreakLabel=ff9f1c&sideLabels=99ccff&dates=9a9aaf" height="150" alt="espenhk's GitHub contribution streak"/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:060a18,50:0c1030,100:060a18&height=90&section=footer" width="100%" alt=""/>
 
