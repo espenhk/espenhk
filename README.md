@@ -19,7 +19,6 @@
   </picture>
 </a>
 
-<img src="https://raw.githubusercontent.com/espenhk/espenhk/output/profile-starfleet.svg" width="100%" alt="3D contribution calendar"/>
 
 <a href="https://espen.hk"><img src="https://img.shields.io/badge/Portfolio-espen.hk-ff9f1c?style=for-the-badge&labelColor=0a0e1a" height="36" alt="Portfolio: espen.hk"/></a>
 
@@ -85,6 +84,8 @@
 <a href="https://www.credly.com/badges/98563c94-bf26-4f7d-a2af-ecaad16ab947"><img src="https://images.credly.com/size/110x110/images/969ca68c-6793-4ebc-b35a-1d2663ad3c26/cert_mark_SA_badge_large_300px.png" width="96" alt="Certified SAFe 5 Agilist" title="Certified SAFe 5 Agilist"/></a>
 <!-- <a href="https://www.credly.com/badges/BADGE_ID"><img src="https://images.credly.com/size/110x110/images/IMAGE_ID/image.png" width="96" alt="Confluent Fundamentals Accreditation" title="Confluent Fundamentals Accreditation"/></a> -->
 </p>
+
+<img src="https://raw.githubusercontent.com/espenhk/espenhk/output/profile-starfleet.svg" width="100%" alt="3D contribution calendar"/>
 
 <br/>
 
