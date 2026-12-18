@@ -38,10 +38,14 @@
 
 | Repository | Mission |
 |:--|:--|
-| [**gamer-ai**](https://github.com/espenhk/gamer-ai) | RL agent for TrackMania |
+| [**gamer-ai**](https://github.com/espenhk/gamer-ai) | Multi-game reinforcement-learning framework, from TrackMania to StarCraft 2 |
 | [**travelling-salesman-genetic**](https://github.com/espenhk/travelling-salesman-genetic) | Genetic algorithm + TSP solver |
 | [**twitch-clip-extension**](https://github.com/espenhk/twitch-clip-extension) | Random clip player for Twitch |
 | [**tromsoflaggfotball**](https://github.com/espenhk/tromsoflaggfotball) | Tromsø Flaggfotball front page |
+| [**season-scheduler**](https://github.com/espenhk/season-scheduler) | Football season fixture scheduler for Eliteserien and Toppserien |
+| [**espenhk-hobby-projects**](https://github.com/espenhk/espenhk-hobby-projects) | Independent hobby projects in one repo |
+
+More at [espenhk.github.io](https://espenhk.github.io).
 
 <br/>
 
