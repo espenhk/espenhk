@@ -60,27 +60,24 @@ Mathematical background, sports geek, cocktail nerd.
 | [Anthropic FDE Resident](https://www.credly.com/badges/9e9bd0b3-b3af-4351-a040-008c239ef915) | — |
 | [PL-300 Microsoft Certified: Power BI Data Analyst](https://learn.microsoft.com/api/credentials/share/nb-no/espenhk/E4E33B74F0229C7C?sharingId=272AF5452A042CE1) | 01.2024 |
 | Confluent Fundamentals Accreditation | 10.2022 |
-| IBM Certified Solution Developer – App Connect V11 | 09.2022 |
-| IBM Event Streams Developer Essentials | 05.2022 |
-| DP-900 Azure Data Fundamentals | 02.2022 |
-| Certified SAFe® 5 Agilist | 09.2021 |
+| [IBM Certified Solution Developer – App Connect V11](https://www.credly.com/badges/47f7e44a-7b35-4b04-bc8a-97942803658d) | 09.2022 |
+| [IBM Event Streams Developer Essentials](https://www.credly.com/badges/feec1edf-e3b0-4563-b064-53632e0a3d40) | 05.2022 |
+| [DP-900 Azure Data Fundamentals](https://www.credly.com/badges/975b92f7-7a6b-4dc2-b36f-a269ca944b37) | 02.2022 |
+| [Certified SAFe® 5 Agilist](https://www.credly.com/badges/98563c94-bf26-4f7d-a2af-ecaad16ab947) | 09.2021 |
 
 <!--
-  CREDLY BADGES: uncomment a line and fill in its two IDs to show the badge.
-  On Credly: open the badge > Share > Embed. The embed code contains both:
-    BADGE_ID  → the long ID in the badge's public URL: credly.com/badges/BADGE_ID
-    IMAGE_ID  → the ID in the image URL: images.credly.com/images/IMAGE_ID/image.png
-  Delete lines for badges you don't have on Credly; copy a line to add more.
-  PL-300 is on Microsoft Learn, not Credly: it uses the Microsoft associate badge and the Learn share link.
+  Badges link to Credly (or Microsoft Learn for PL-300). To add one from Credly: Share > Embed gives the
+  badge ID (credly.com/badges/<ID>); right-click the badge image for its images.credly.com address.
+  Confluent Fundamentals has no badge yet: uncomment its line and fill in BADGE_ID and IMAGE_ID.
 -->
 <p align="center">
-<!-- <a href="https://www.credly.com/badges/9e9bd0b3-b3af-4351-a040-008c239ef915"><img src="https://images.credly.com/size/110x110/images/IMAGE_ID/image.png" width="96" alt="Anthropic FDE Resident" title="Anthropic FDE Resident"/></a> -->
-<a href="https://learn.microsoft.com/api/credentials/share/nb-no/espenhk/E4E33B74F0229C7C?sharingId=272AF5452A042CE1"><img src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-associate-badge.svg" width="96" alt="PL-300 Power BI Data Analyst" title="PL-300 Power BI Data Analyst (Microsoft Learn)"/></a>
-<!-- <a href="https://www.credly.com/badges/BADGE_ID"><img src="https://images.credly.com/size/110x110/images/IMAGE_ID/image.png" width="96" alt="DP-900 Azure Data Fundamentals" title="DP-900 Azure Data Fundamentals"/></a> -->
+<a href="https://www.credly.com/badges/9e9bd0b3-b3af-4351-a040-008c239ef915"><img src="https://images.credly.com/size/110x110/images/6905e502-9b81-4105-95cb-0200cd36459d/blob" width="96" alt="Anthropic FDE Resident" title="Anthropic FDE Resident"/></a>
+<a href="https://learn.microsoft.com/api/credentials/share/nb-no/espenhk/E4E33B74F0229C7C?sharingId=272AF5452A042CE1"><img src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-associate-badge.svg" width="96" alt="PL-300 Power BI Data Analyst" title="PL-300 Power BI Data Analyst"/></a>
+<a href="https://www.credly.com/badges/47f7e44a-7b35-4b04-bc8a-97942803658d"><img src="https://images.credly.com/size/110x110/images/8c36261f-7218-4d8b-8835-b0954843609f/Badge_C0003107.png" width="96" alt="IBM App Connect Enterprise V11 Solution Developer" title="IBM App Connect Enterprise V11 Solution Developer"/></a>
+<a href="https://www.credly.com/badges/feec1edf-e3b0-4563-b064-53632e0a3d40"><img src="https://images.credly.com/size/110x110/images/5b87a0f8-bb4e-4fe9-adbd-7fd6145398df/image.png" width="96" alt="IBM Event Streams Developer Essentials" title="IBM Event Streams Developer Essentials"/></a>
+<a href="https://www.credly.com/badges/975b92f7-7a6b-4dc2-b36f-a269ca944b37"><img src="https://images.credly.com/size/110x110/images/70eb1e3f-d4de-4377-a062-b20fb29594ea/azure-data-fundamentals-600x600.png" width="96" alt="DP-900 Azure Data Fundamentals" title="DP-900 Azure Data Fundamentals"/></a>
+<a href="https://www.credly.com/badges/98563c94-bf26-4f7d-a2af-ecaad16ab947"><img src="https://images.credly.com/size/110x110/images/969ca68c-6793-4ebc-b35a-1d2663ad3c26/cert_mark_SA_badge_large_300px.png" width="96" alt="Certified SAFe 5 Agilist" title="Certified SAFe 5 Agilist"/></a>
 <!-- <a href="https://www.credly.com/badges/BADGE_ID"><img src="https://images.credly.com/size/110x110/images/IMAGE_ID/image.png" width="96" alt="Confluent Fundamentals Accreditation" title="Confluent Fundamentals Accreditation"/></a> -->
-<!-- <a href="https://www.credly.com/badges/BADGE_ID"><img src="https://images.credly.com/size/110x110/images/IMAGE_ID/image.png" width="96" alt="IBM App Connect V11 Solution Developer" title="IBM App Connect V11 Solution Developer"/></a> -->
-<!-- <a href="https://www.credly.com/badges/BADGE_ID"><img src="https://images.credly.com/size/110x110/images/IMAGE_ID/image.png" width="96" alt="IBM Event Streams Developer Essentials" title="IBM Event Streams Developer Essentials"/></a> -->
-<!-- <a href="https://www.credly.com/badges/BADGE_ID"><img src="https://images.credly.com/size/110x110/images/IMAGE_ID/image.png" width="96" alt="Certified SAFe 5 Agilist" title="Certified SAFe 5 Agilist"/></a> -->
 </p>
 
 <br/>
