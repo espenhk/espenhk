@@ -43,7 +43,7 @@
 | [**twitch-clip-extension**](https://github.com/espenhk/twitch-clip-extension) | Random clip player for Twitch |
 | [**tromsoflaggfotball**](https://github.com/espenhk/tromsoflaggfotball) | Tromsø Flaggfotball front page |
 | [**season-scheduler**](https://github.com/espenhk/season-scheduler) | Football season fixture scheduler for Eliteserien and Toppserien |
-| [**espenhk-hobby-projects**](https://github.com/espenhk/espenhk-hobby-projects) | Hobby projects: skate race predictor, conversational analytics |
+| [**espenhk-hobby-projects**](https://github.com/espenhk/espenhk-hobby-projects) | Independent hobby projects in one repo |
 
 More at [espenhk.github.io](https://espenhk.github.io).
 
