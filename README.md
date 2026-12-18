@@ -53,7 +53,36 @@ Mathematical background, sports geek, cocktail nerd.
 
 <br/>
 
-<img src="https://img.shields.io/badge/03-Activity_Log-0a0e1a?style=for-the-badge&labelColor=ff9f1c" alt="03 · Activity Log"/>
+<img src="https://img.shields.io/badge/03-Commendations-0a0e1a?style=for-the-badge&labelColor=ff9f1c" alt="03 · Commendations"/>
+
+| Certification | Issued |
+|:--|:--|
+| PL-300 Microsoft Certified: Power BI Data Analyst | 01.2024 |
+| Confluent Fundamentals Accreditation | 10.2022 |
+| IBM Certified Solution Developer – App Connect V11 | 09.2022 |
+| IBM Event Streams Developer Essentials | 05.2022 |
+| DP-900 Azure Data Fundamentals | 02.2022 |
+| Certified SAFe® 5 Agilist | 09.2021 |
+
+<!--
+  CREDLY BADGES: uncomment a line and fill in its two IDs to show the badge.
+  On Credly: open the badge > Share > Embed. The embed code contains both:
+    BADGE_ID  → the long ID in the badge's public URL: credly.com/badges/BADGE_ID
+    IMAGE_ID  → the ID in the image URL: images.credly.com/images/IMAGE_ID/image.png
+  Delete lines for badges you don't have on Credly; copy a line to add more.
+-->
+<p align="center">
+<!-- <a href="https://www.credly.com/badges/BADGE_ID"><img src="https://images.credly.com/size/110x110/images/IMAGE_ID/image.png" width="96" alt="PL-300 Power BI Data Analyst" title="PL-300 Power BI Data Analyst"/></a> -->
+<!-- <a href="https://www.credly.com/badges/BADGE_ID"><img src="https://images.credly.com/size/110x110/images/IMAGE_ID/image.png" width="96" alt="DP-900 Azure Data Fundamentals" title="DP-900 Azure Data Fundamentals"/></a> -->
+<!-- <a href="https://www.credly.com/badges/BADGE_ID"><img src="https://images.credly.com/size/110x110/images/IMAGE_ID/image.png" width="96" alt="Confluent Fundamentals Accreditation" title="Confluent Fundamentals Accreditation"/></a> -->
+<!-- <a href="https://www.credly.com/badges/BADGE_ID"><img src="https://images.credly.com/size/110x110/images/IMAGE_ID/image.png" width="96" alt="IBM App Connect V11 Solution Developer" title="IBM App Connect V11 Solution Developer"/></a> -->
+<!-- <a href="https://www.credly.com/badges/BADGE_ID"><img src="https://images.credly.com/size/110x110/images/IMAGE_ID/image.png" width="96" alt="IBM Event Streams Developer Essentials" title="IBM Event Streams Developer Essentials"/></a> -->
+<!-- <a href="https://www.credly.com/badges/BADGE_ID"><img src="https://images.credly.com/size/110x110/images/IMAGE_ID/image.png" width="96" alt="Certified SAFe 5 Agilist" title="Certified SAFe 5 Agilist"/></a> -->
+</p>
+
+<br/>
+
+<img src="https://img.shields.io/badge/04-Activity_Log-0a0e1a?style=for-the-badge&labelColor=ff9f1c" alt="04 · Activity Log"/>
 
 <br/><br/>
 
