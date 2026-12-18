@@ -9,10 +9,19 @@
 <div align="center">
 
 <a href="https://espen.hk">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:060a18,50:0c1030,100:060a18&height=220&section=header&text=ESPEN%20H.%20KRISTENSEN&fontSize=40&fontColor=ff9f1c&fontAlignY=38&desc=Turning%20caffeine%20into%20pipelines%20since%202015.&descSize=16&descAlignY=58&descColor=99ccff&animation=fadeIn" width="100%" alt="Espen H. Kristensen: Turning caffeine into pipelines since 2015."/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:060a18,50:0c1030,100:060a18&height=220&section=header&text=ESPEN%20H.%20KRISTENSEN&fontSize=40&fontColor=ff9f1c&fontAlignY=45&animation=fadeIn" width="100%" alt="Espen H. Kristensen"/>
+</a>
+
+<a href="https://espen.hk">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=VT323&size=28&duration=3000&pause=1200&color=FF9F1C&center=true&vCenter=true&width=600&height=50&lines=Turning%20caffeine%20into%20pipelines%20since%202015.;Data%20Engineer%20%40%20TRY%20AS;Making%20data%20behave%2C%20one%20DAG%20at%20a%20time.;Pipelines%20by%20day%2C%20cocktails%20by%20night.;Ctrl%2BS-ing%20the%20world%2C%20one%20dataset%20at%20a%20time.;Teaching%20machines%20to%20be%20slightly%20less%20wrong.;SELECT%20%2A%20FROM%20life%20WHERE%20fun%20%3D%20true"/>
+    <img src="https://readme-typing-svg.demolab.com?font=VT323&size=28&duration=3000&pause=1200&color=9A5200&center=true&vCenter=true&width=600&height=50&lines=Turning%20caffeine%20into%20pipelines%20since%202015.;Data%20Engineer%20%40%20TRY%20AS;Making%20data%20behave%2C%20one%20DAG%20at%20a%20time.;Pipelines%20by%20day%2C%20cocktails%20by%20night.;Ctrl%2BS-ing%20the%20world%2C%20one%20dataset%20at%20a%20time.;Teaching%20machines%20to%20be%20slightly%20less%20wrong.;SELECT%20%2A%20FROM%20life%20WHERE%20fun%20%3D%20true" alt="Turning caffeine into pipelines since 2015."/>
+  </picture>
 </a>
 
 <img src="https://streak-stats.demolab.com/?user=espenhk&background=0a0e1a&border=1e2640&stroke=1e2640&ring=ff9f1c&fire=e8655a&currStreakNum=f0eddf&sideNums=f0eddf&currStreakLabel=ff9f1c&sideLabels=99ccff&dates=9a9aaf" height="150" alt="espenhk's GitHub contribution streak"/>
+
+<img src="https://raw.githubusercontent.com/espenhk/espenhk/output/profile-starfleet.svg" width="100%" alt="3D contribution calendar"/>
 
 Passionate about **data engineering**, **LLMs** and **responsible AI**.<br/>
 Mathematical background, sports geek, cocktail nerd.

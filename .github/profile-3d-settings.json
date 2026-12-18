@@ -1,0 +1,11 @@
+{
+  "type": "normal",
+  "fileName": "profile-starfleet.svg",
+  "backgroundColor": "#0a0e1a",
+  "foregroundColor": "#f0eddf",
+  "strongColor": "#ff9f1c",
+  "weakColor": "#9a9aaf",
+  "radarColor": "#cc99ff",
+  "growingAnimation": true,
+  "contribColors": ["#131a2e", "#5c3a0a", "#9a5200", "#e08a0c", "#ff9f1c"]
+}
