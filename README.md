@@ -57,6 +57,7 @@ Mathematical background, sports geek, cocktail nerd.
 
 | Certification | Issued |
 |:--|:--|
+| [Anthropic FDE Resident](https://www.credly.com/badges/9e9bd0b3-b3af-4351-a040-008c239ef915) | — |
 | PL-300 Microsoft Certified: Power BI Data Analyst | 01.2024 |
 | Confluent Fundamentals Accreditation | 10.2022 |
 | IBM Certified Solution Developer – App Connect V11 | 09.2022 |
@@ -72,6 +73,7 @@ Mathematical background, sports geek, cocktail nerd.
   Delete lines for badges you don't have on Credly; copy a line to add more.
 -->
 <p align="center">
+<!-- <a href="https://www.credly.com/badges/9e9bd0b3-b3af-4351-a040-008c239ef915"><img src="https://images.credly.com/size/110x110/images/IMAGE_ID/image.png" width="96" alt="Anthropic FDE Resident" title="Anthropic FDE Resident"/></a> -->
 <!-- <a href="https://www.credly.com/badges/BADGE_ID"><img src="https://images.credly.com/size/110x110/images/IMAGE_ID/image.png" width="96" alt="PL-300 Power BI Data Analyst" title="PL-300 Power BI Data Analyst"/></a> -->
 <!-- <a href="https://www.credly.com/badges/BADGE_ID"><img src="https://images.credly.com/size/110x110/images/IMAGE_ID/image.png" width="96" alt="DP-900 Azure Data Fundamentals" title="DP-900 Azure Data Fundamentals"/></a> -->
 <!-- <a href="https://www.credly.com/badges/BADGE_ID"><img src="https://images.credly.com/size/110x110/images/IMAGE_ID/image.png" width="96" alt="Confluent Fundamentals Accreditation" title="Confluent Fundamentals Accreditation"/></a> -->
