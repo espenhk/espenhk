@@ -17,7 +17,7 @@ Mathematical background, sports geek, cocktail nerd.
 
 <a href="https://espen.hk"><img src="https://img.shields.io/badge/Portfolio-espen.hk-ff9f1c?style=for-the-badge&labelColor=0a0e1a" height="36" alt="Portfolio: espen.hk"/></a>
 
-[![PwC Norway · Manager](https://img.shields.io/badge/PwC_Norway-Manager-cc99ff?style=flat-square&labelColor=131a2e)](https://linkedin.com/in/espenhk)
+[![Data Engineer · TRY AS](https://img.shields.io/badge/TRY_AS-Data_Engineer-cc99ff?style=flat-square&labelColor=131a2e)](https://linkedin.com/in/espenhk)
 [![Oslo, Norway](https://img.shields.io/badge/Based_in-Oslo_🇳🇴-99ccff?style=flat-square&labelColor=131a2e)](#)
 [![Email](https://img.shields.io/badge/Email-espenhkristensen%40gmail.com-e8655a?style=flat-square&labelColor=131a2e)](mailto:espenhkristensen@gmail.com)
 
