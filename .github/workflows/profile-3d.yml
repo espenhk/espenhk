@@ -1,5 +1,6 @@
 # Draws the 3D contribution calendar in the README, in Starfleet colours
-# (.github/profile-3d-settings.json). Runs daily and on demand.
+# (.github/profile-3d-settings.json); .github/scripts/starfleet_pie.py recolours the
+# language donut. Runs daily and on demand.
 # The SVG goes to the `output` branch, so main never gets generated commits;
 # each run replaces that branch with a single fresh commit.
 name: Profile 3D contributions
@@ -22,6 +23,8 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
           SETTING_JSON: .github/profile-3d-settings.json
+      - name: Recolour the language donut in Starfleet colours
+        run: python3 .github/scripts/starfleet_pie.py profile-3d-contrib/profile-starfleet.svg
       - name: Publish to the output branch
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
